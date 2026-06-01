@@ -1,0 +1,16 @@
+# Python バイトコードキャッシュ
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ログファイル（機密情報やローカルテスト結果が含まれる可能性があるため除外）
+logs/
+
+# 仮想環境
+venv/
+.venv/
+
+# OS一時ファイル
+.DS_Store
+Thumbs.db

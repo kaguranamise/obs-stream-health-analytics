@@ -1,0 +1,2 @@
+# OBS WebSocket 5.x 接続用のライブラリ
+obsws-python>=1.6.1
